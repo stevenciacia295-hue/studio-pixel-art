@@ -1,0 +1,40 @@
+[
+  {
+    "id": "package-characters",
+    "name": "Paket Sprite Karakter",
+    "description": "Tiga sprite karakter dengan sheet animasi: ksatria, penyihir, dan slime.",
+    "includes": [
+      "Ksatria 4 frame",
+      "Penyihir 2 frame",
+      "Slime 2 frame",
+      "File PNG"
+    ],
+    "priceLabel": "Rp300.000",
+    "itchIoUrl": "https://apipi.itch.io"
+  },
+  {
+    "id": "package-environment",
+    "name": "Paket Lingkungan",
+    "description": "Aset adegan dungeon untuk latar area game 2D.",
+    "includes": [
+      "Adegan dungeon 96×64 px",
+      "Sheet pembesaran 6×",
+      "File PNG"
+    ],
+    "priceLabel": "Rp200.000",
+    "itchIoUrl": "https://apipi.itch.io"
+  },
+  {
+    "id": "package-starter",
+    "name": "Paket Awal Indie",
+    "description": "Contoh aset dasar yang merangkum karakter, efek, dan item untuk prototipe.",
+    "includes": [
+      "Contoh karakter",
+      "Efek kilatan dan ledakan",
+      "Ikon item",
+      "File PNG"
+    ],
+    "priceLabel": "Rp100.000",
+    "itchIoUrl": "https://apipi.itch.io"
+  }
+]

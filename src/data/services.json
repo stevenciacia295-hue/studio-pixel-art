@@ -1,0 +1,37 @@
+[
+  {
+    "id": "service-character",
+    "title": "Sprite karakter",
+    "description": "Membuat sprite karakter dalam ukuran pixel kecil dengan beberapa frame animasi sederhana.",
+    "variant": "idle",
+    "image": "/assets/portfolio/karakter-ksatria.png"
+  },
+  {
+    "id": "service-environment",
+    "title": "Tiles lingkungan",
+    "description": "Menyiapkan aset lingkungan seperti latar area dan susunan tiles untuk kebutuhan game 2D.",
+    "variant": "walk",
+    "image": "/assets/portfolio/adegan-dungeon.png"
+  },
+  {
+    "id": "service-ui-item",
+    "title": "UI dan item",
+    "description": "Menyediakan ikon dan item pixel art untuk dipakai pada antarmuka atau inventori game.",
+    "variant": "attack",
+    "image": "/assets/portfolio/ikon-item.png"
+  },
+  {
+    "id": "service-effect",
+    "title": "Animasi efek",
+    "description": "Membuat urutan frame efek visual seperti kilatan dan ledakan untuk aksi dalam game.",
+    "variant": "attack",
+    "image": "/assets/portfolio/efek-ledakan.png"
+  },
+  {
+    "id": "service-custom",
+    "title": "Aset khusus sesuai brief",
+    "description": "Menyesuaikan ruang lingkup aset dengan brief yang dikirim, termasuk karakter, lingkungan, item, dan efek.",
+    "variant": "idle",
+    "image": "/assets/portfolio/karakter-slime.png"
+  }
+]

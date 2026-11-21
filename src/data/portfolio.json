@@ -1,0 +1,102 @@
+[
+  {
+    "id": "karakter-ksatria",
+    "title": "Karakter ksatria",
+    "category": "Karakter",
+    "summary": "Sprite karakter ksatria dalam bentuk sheet animasi.",
+    "details": "Ksatria dibuat sebagai sprite 16×16 px dengan empat frame berurutan. Sheet pembesaran 8× disiapkan agar detail tiap frame tetap tajam saat ditampilkan lebih besar.",
+    "variant": "idle",
+    "image": "/assets/portfolio/karakter-ksatria.png",
+    "sprite": {
+      "src": "/assets/portfolio/karakter-ksatria_x8.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frameCount": 4
+    },
+    "tags": ["64×16 px", "sheet 512×128 px"]
+  },
+  {
+    "id": "karakter-penyihir",
+    "title": "Karakter penyihir",
+    "category": "Karakter",
+    "summary": "Sprite karakter penyihir dalam bentuk sheet animasi.",
+    "details": "Penyihir dibuat sebagai sprite 16×16 px dengan dua frame berurutan. Sheet pembesaran 8× membantu menjaga ketajaman pixel saat dipakai sebagai contoh tampilan.",
+    "variant": "idle",
+    "image": "/assets/portfolio/karakter-penyihir.png",
+    "sprite": {
+      "src": "/assets/portfolio/karakter-penyihir_x8.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frameCount": 2
+    },
+    "tags": ["32×16 px", "sheet 256×128 px"]
+  },
+  {
+    "id": "karakter-slime",
+    "title": "Karakter slime",
+    "category": "Karakter",
+    "summary": "Sprite karakter slime dalam bentuk sheet animasi.",
+    "details": "Slime dibuat sebagai sprite 16×16 px dengan dua frame berurutan. Sheet pembesaran 8× memperlihatkan bentuk karakter tanpa mengaburkan detail pixel.",
+    "variant": "idle",
+    "image": "/assets/portfolio/karakter-slime.png",
+    "sprite": {
+      "src": "/assets/portfolio/karakter-slime_x8.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frameCount": 2
+    },
+    "tags": ["32×16 px", "sheet 256×128 px"]
+  },
+  {
+    "id": "efek-kilatan",
+    "title": "Efek kilatan",
+    "category": "Efek",
+    "summary": "Sprite efek kilatan dalam bentuk sheet animasi.",
+    "details": "Efek kilatan tersusun dari empat frame berukuran 16×16 px. Sheet pembesaran 8× memperlihatkan tiap tahap efek tanpa mengaburkan bentuk pixel.",
+    "variant": "attack",
+    "image": "/assets/portfolio/efek-kilatan.png",
+    "sprite": {
+      "src": "/assets/portfolio/efek-kilatan_x8.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frameCount": 4
+    },
+    "tags": ["64×16 px", "sheet 512×128 px"]
+  },
+  {
+    "id": "efek-ledakan",
+    "title": "Efek ledakan",
+    "category": "Efek",
+    "summary": "Sprite efek ledakan dalam bentuk sheet animasi.",
+    "details": "Efek ledakan tersusun dari enam frame berukuran 16×16 px. Sheet pembesaran 6× menjaga urutan frame tetap jelas saat dilihat dalam ukuran besar.",
+    "variant": "attack",
+    "image": "/assets/portfolio/efek-ledakan.png",
+    "sprite": {
+      "src": "/assets/portfolio/efek-ledakan_x6.png",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frameCount": 6
+    },
+    "tags": ["96×16 px", "sheet 576×96 px"]
+  },
+  {
+    "id": "ikon-item",
+    "title": "Ikon item",
+    "category": "Item",
+    "summary": "Sheet ikon item siap dipakai untuk antarmuka game.",
+    "details": "Kumpulan ikon item disajikan dalam sheet 64×32 px dengan versi pembesaran 8×. Aset ini dapat dipakai sebagai referensi ikon antarmuka atau perlengkapan game.",
+    "variant": "idle",
+    "image": "/assets/portfolio/ikon-item.png",
+    "tags": ["64×32 px", "sheet 512×256 px"]
+  },
+  {
+    "id": "adegan-dungeon",
+    "title": "Adegan dungeon",
+    "category": "Lingkungan",
+    "summary": "Aset adegan dungeon untuk latar atau area game.",
+    "details": "Adegan dungeon memakai latar 96×64 px dengan versi pembesaran 6×. Komposisinya dapat dipakai sebagai dasar area bawah tanah atau referensi lingkungan game.",
+    "variant": "walk",
+    "image": "/assets/portfolio/adegan-dungeon.png",
+    "tags": ["96×64 px", "sheet 576×384 px"]
+  }
+]

@@ -1,0 +1,225 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --color-ink-950: #0b1020;
+  --color-ink-900: #121a32;
+  --color-ink-800: #1c2748;
+  --color-pixel-300: #9bf6ff;
+  --color-pixel-400: #4deeea;
+  --color-pixel-500: #14c8c8;
+  --color-accent-400: #ffd166;
+  --color-accent-500: #f4a53b;
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--color-ink-950);
+  background-image:
+    linear-gradient(rgba(77, 238, 234, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(77, 238, 234, 0.04) 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: #f8fafc;
+  font-family: var(--font-sans);
+}
+
+img {
+  image-rendering: pixelated;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-accent-400);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  z-index: 50;
+  border: 2px solid var(--color-ink-950);
+  background: var(--color-accent-400);
+  color: var(--color-ink-950);
+  font-weight: 700;
+  padding: 0.75rem 1rem;
+  text-decoration: none;
+  transition: top 120ms steps(3, end);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.pixel-button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--color-ink-950);
+  border-radius: 0;
+  background: var(--color-pixel-400);
+  box-shadow: 4px 4px 0 #0a5b63;
+  color: var(--color-ink-950);
+  font-weight: 700;
+  line-height: 1.2;
+  padding: 0.75rem 1rem;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 80ms steps(2, end), box-shadow 80ms steps(2, end);
+}
+
+.pixel-button:hover {
+  box-shadow: 2px 2px 0 #0a5b63;
+  transform: translate(2px, 2px);
+}
+
+.pixel-button:active {
+  box-shadow: 0 0 0 #0a5b63;
+  transform: translate(4px, 4px);
+}
+
+.pixel-button--primary {
+  background: var(--color-accent-400);
+  box-shadow: 4px 4px 0 #8a5a13;
+}
+
+.pixel-button--primary:hover {
+  box-shadow: 2px 2px 0 #8a5a13;
+}
+
+.pixel-button--primary:active {
+  box-shadow: 0 0 0 #8a5a13;
+}
+
+.pixel-button--ghost {
+  border-color: var(--color-pixel-400);
+  background: var(--color-ink-900);
+  box-shadow: 4px 4px 0 #0a5b63;
+  color: var(--color-pixel-300);
+}
+
+.pixel-panel {
+  border: 2px solid var(--color-pixel-500);
+  border-radius: 0;
+  background: var(--color-ink-900);
+  box-shadow: 5px 5px 0 #08333a;
+}
+
+.pixel-panel--accent {
+  border-color: var(--color-accent-500);
+  box-shadow: 5px 5px 0 #6b430d;
+}
+
+.pixel-tag {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--color-pixel-400);
+  background: rgba(77, 238, 234, 0.1);
+  color: var(--color-pixel-300);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 0.25rem 0.5rem;
+  text-transform: uppercase;
+}
+
+.pixel-art {
+  image-rendering: pixelated;
+}
+
+.pixel-art__grid {
+  display: grid;
+  grid-template-columns: repeat(8, 10px);
+  grid-template-rows: repeat(8, 10px);
+  gap: 0;
+}
+
+.pixel-art__cell {
+  width: 10px;
+  height: 10px;
+}
+
+.pixel-art__label {
+  color: #f8fafc;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.sprite-window {
+  width: 80px;
+  height: 80px;
+  overflow: hidden;
+  border: 2px solid var(--color-pixel-500);
+  background: var(--color-ink-950);
+}
+
+.sprite-sheet-window {
+  overflow: hidden;
+  border: 2px solid var(--color-pixel-500);
+  background: var(--color-ink-950);
+}
+
+.sprite-sheet-strip {
+  display: block;
+  max-width: none;
+  animation: sprite-sheet-play 800ms infinite;
+}
+
+@keyframes sprite-sheet-play {
+  to {
+    transform: translateX(calc(-1 * var(--sprite-width)));
+  }
+}
+
+.sprite-strip {
+  display: flex;
+  width: 320px;
+  animation: sprite-walk 800ms steps(4, end) infinite;
+}
+
+.sprite-frame {
+  display: grid;
+  flex: 0 0 80px;
+  width: 80px;
+  height: 80px;
+  grid-template-columns: repeat(8, 10px);
+  grid-template-rows: repeat(8, 10px);
+}
+
+@keyframes sprite-walk {
+  to {
+    transform: translateX(-320px);
+  }
+}
+
+.pixel-divider {
+  height: 4px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--color-pixel-500) 0 12px,
+    transparent 12px 20px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

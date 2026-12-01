@@ -34,8 +34,8 @@ export default function Footer() {
       </div>
       <div className="pixel-divider" />
       <p className="mx-auto max-w-6xl px-4 py-4 text-xs text-slate-300">
-        MVP — konten dan identitas berlabel placeholder belum diganti dengan
-        data final.
+        Form brief diproses di perangkat Anda. Tidak ada login dan tidak ada
+        server penyimpanan data.
       </p>
     </footer>
   )

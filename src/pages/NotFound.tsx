@@ -1,7 +1,6 @@
 import { Link } from 'react-router'
 import PageHeader from '../components/PageHeader'
 import PixelPanel from '../components/PixelPanel'
-import PlaceholderArt from '../components/PlaceholderArt'
 import { useDocumentMeta } from '../hooks/useDocumentMeta'
 
 export default function NotFound() {
@@ -18,7 +17,11 @@ export default function NotFound() {
         description="Halaman yang Anda cari tidak tersedia."
       />
       <PixelPanel className="flex flex-col gap-6 p-6 sm:flex-row sm:items-center sm:p-8">
-        <PlaceholderArt />
+        <img
+          src="/assets/portfolio/karakter-slime.png"
+          alt="Karakter slime Apipi Studio"
+          className="h-24 w-auto"
+        />
         <div>
           <h2 className="text-xl font-bold text-white">
             Kembali ke jalur pemesanan

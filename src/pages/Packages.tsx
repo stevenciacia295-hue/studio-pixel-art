@@ -14,7 +14,7 @@ export default function Packages() {
       <PageHeader
         eyebrow="Paket Aset"
         title="Paket Aset"
-        description="Kartu paket siap. Harga dan tautan itch.io masih placeholder dan tidak akan mengarah ke toko palsu."
+        description="Paket aset pixel art dengan harga tertera dan tautan ke toko itch.io Apipi Studio."
       />
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {assetPackages.map((item) => (
